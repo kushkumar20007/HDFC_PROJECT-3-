@@ -27,7 +27,11 @@ This project turns banking data into a four-page interactive report that helps a
 | 🔢 Transactions | 🧾 Loan Repayments | 👥 Accounts | 🏢 Branches | 🌆 Cities | 🛍️ Products |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | **500,000** | **150,000** | **100,000** | **500** | **8** | **10** |
- 
+
+ ## 🎥 Video Demonstration
+
+[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](Video)
+
 ## 🖥️ Dashboard Pages
  
 | # | Page | What you will see |
