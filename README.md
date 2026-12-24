@@ -30,7 +30,7 @@ This project turns banking data into a four-page interactive report that helps a
 
  ## 🎥 Video Demonstration
 
-[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](Video)
+[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](https://drive.google.com/file/d/1LIMVMBQ99y3YKyqsZ8ZSjtbCtdWrmI6Z/view?usp=sharing)
 
 ## 🖥️ Dashboard Pages
  
